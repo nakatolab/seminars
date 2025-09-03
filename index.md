@@ -7,6 +7,16 @@
 
 ## 過去のセミナー
 
+### 第20回 （2025年9月2日（火） 14:00-15:00）
+#### Speaker: Dr. Wan Kin AU YEUNG (International Christian University)
+タイトル: Epigenome and Chromatin Architecture Rewiring in Mammalian Oocyte Development
+
+要旨: <br>
+The mammalian oocyte undergoes epigenomic and three-dimensional (3D) chromatin reorganization that establishes cell identity and primes embryogenesis. This seminar provides an overview on key molecular milestones of oocyte growth (DNA methylation dynamics, histone modification landscapes, and 3D genome architecture), and highlights recent advances. Referencing to prior contribution, this seminar also introduces our ongoing work that integrates bioinformatics and machine-learning models to map regulatory network and infer causality.
+
+* 公開：Zoom配信なし
+* 発表言語：英語
+
 ### 第19回 （2025年6月10日（火） 15:00-16:00）
 #### Speaker: Prof. Hsuan Cheng Huang (National Yang Ming Chiao Tung University)
 タイトル: Learning single-cell RNA velocity with cell-specific kinetics
