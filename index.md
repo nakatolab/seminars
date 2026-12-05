@@ -8,7 +8,7 @@
 ## 過去のセミナー
 
 ### 第21回 （2026年11月30日（月） 15:00-16:30）
-#### Speaker: Prof. Markus List (Technical University of Munich)
+#### Speaker: Prof. Markus List (Data Science in Systems Biology, TUM School of Life Sciences, Technical University of Munich)
 タイトル: Data leakage is a widespread issue in machine learning in the biomedical domain: How to spot it, avoid it, and fix it
 
 要旨: <br>
